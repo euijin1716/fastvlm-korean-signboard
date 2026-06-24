@@ -1,0 +1,47 @@
+# === Model weights — never commit (see README for download/reproduction) ===
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.mlpackage
+*.mlmodelc
+*.gguf
+*.npz
+checkpoints/
+models/
+**/models_registry/
+
+# === Datasets (AIHub redistribution prohibited; see data/README.md) ===
+data/AIHub_images/
+**/AIHub_images/
+**/원천데이터*/
+*.7z
+*.zip
+*.tar
+*.tar.gz
+
+# === Raw eval dumps & logs (aggregates live in experiments/) ===
+results/
+logs/
+*.log
+
+# === Python ===
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+*_env/
+.ipynb_checkpoints/
+
+# === Reports / deliverables (kept local) ===
+*.docx
+*.pdf
+*.pptx
+
+# === OS / editor ===
+.DS_Store
+.idea/
+.vscode/
+*.swp
